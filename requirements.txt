@@ -1,0 +1,4 @@
+telethon>=1.34.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+click>=8.1.7
